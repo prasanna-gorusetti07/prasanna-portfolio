@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prasanna | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4ff;
+      color: #222;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      max-width: 500px;
+      margin: 20px auto;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 4px 15px #ccc;
+    }
+    h1, h2 { color: #3155c6; }
+    .skills {
+      background: #e8edff;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    .project {
+      background: #f7f8fc;
+      padding: 12px;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+    a { color: #3155c6; overflow-wrap: anywhere; }
+    button {
+      background: #3155c6;
+      color: white;
+      padding: 13px 22px;
+      border: none;
+      border-radius: 9px;
+      font-size: 16px;
+    }
+    #message { color: #168044; font-weight: bold; }
+    footer { color: #666; font-size: 13px; margin-top: 25px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hi, I'm Prasanna!</h1>
+    <p>Welcome to my personal portfolio website.</p>
+
+    <h2>About Me</h2>
+    <p>
+      I am a 3rd-year B.Tech Computer Science
+      and Engineering student learning Python
+      and web development.
+    </p>
+
+    <h2>My Skills</h2>
+    <div class="skills">
+      HTML | CSS | Python (Beginner)
+    </div>
+
+    <h2>My Project</h2>
+    <div class="project">
+      <h3>Personal Portfolio Website</h3>
+      <p>My first project built using HTML, CSS and JavaScript.</p>
+    </div>
+
+    <h2>My Career Goal</h2>
+    <p>
+      I want to improve my programming skills,
+      build useful projects and get a software
+      development internship.
+    </p>
+
+    <h2>Contact Me</h2>
+    <p>
+      Email:
+      <a href="mailto:gorusettiprasanna07@gmail.com">
+        gorusettiprasanna07@gmail.com
+      </a>
+    </p>
+
+    <button onclick="showMessage()">Say Hello!</button>
+    <p id="message"></p>
+
+    <footer>© 2026 Prasanna | Student Portfolio</footer>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerText =
+        "Thank you for visiting my portfolio!";
+    }
+  </script>
+</body>
+</html>
